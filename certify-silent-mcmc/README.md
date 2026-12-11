@@ -1,6 +1,6 @@
 # Certifying and Correcting Silent MCMC Failures
 
-Code, data and results for **Certifying and Correcting Silent MCMC Failures: From Variable Selection to Protein Alignment**, Melika Gorgi and Kourosh Mirsohi, 2026.
+Code, data and results for **Certifying and Correcting Silent MCMC Failures: From Variable Selection to Protein Alignment**, Kourosh Mirsohi, Melika Gorgi and Ali Zakeri, 2026.
 
 All commands below are run from this folder (`certify-silent-mcmc/`).
 
@@ -79,6 +79,7 @@ Times are wall-clock for a single process on a 2-core x86-64 VM, usually with an
 | Exact checks (appendix tables) | `exact_twophase.py`, `exact_nested.py` | `v3/results/exact_*.json` | 5 min |
 | Partial phases, compact-patch control (Figure 4, appendix table) | `middle_phase.py`, `middle_control.py`, `rigid_control.py` | `v3/results/middle_phase/`, `v3/figures/adk_partial.pdf` | 10 min |
 | Figure 1 | `python v3/code/experiments/fig_concept.py` | `v3/figures/profiles.pdf` | 5 min (cached profiles included) |
+| Single-bit example (Appendix H, Figure 8), witness quality (Appendix I, Table 32), multi-start comparison (Section 6, Appendix D) | `bash v3/revision/scripts/run_all.sh . python` (see `v3/revision/README.md`) | `v3/revision/outputs/`, `figures/e1_toy.pdf`, `tables/e2_summary.tex` | 1 min |
 | Rugged synthetic regime (appendix Table 14) | `python v3/code/experiments/exp_alarm.py`, then `make_tables.py` | `v3/results/alarm/` | 10 min |
 | Standard runs on proteins (Appendix D) | `rerun_v1_chains.py`, `analyze_v1chains.py` | `v3/results/v1chains/`, `summary_v1chains.json` | 1 h |
 | End-to-end replicates, error budget, cost (appendix tables) | `python v3/code/experiments/pipeline_rep.py --case syn_n40_d6_q0.1_s1,pscdb_N_74,pscdb_CL_64,pscdb_O_19,pscdb_N_141 --seeds 1,2,3` | `v3/results/pipeline_reps/` | 25 min |

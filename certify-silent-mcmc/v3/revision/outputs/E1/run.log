@@ -1,0 +1,238 @@
+{
+ "log_rho_w": -27.725887222397812,
+ "ell_w": 56.0,
+ "log_rho_C": -18.44779474837079,
+ "log_rho_D": -9.732507244564204e-09,
+ "size_C": 10701,
+ "c_D": 9.732507244564204e-09,
+ "lam_c": 0.49510945848752186,
+ "s_C_at_lam_c": 3.915536630927363e-05,
+ "E_D_ell_at_lam_c": 0.0005753180413527444,
+ "delta_bound": 6.99383949727184e-07,
+ "lam_first_certified_vs_trapped_limit": 0.4951101578714715,
+ "actual_delay": 6.993839496427512e-07,
+ "weaker_witnesses": [
+  {
+   "j": 0,
+   "ell": 56.0,
+   "log_rho": -27.725887222397812,
+   "floor_at_1": 28.274112777602188,
+   "lam_cert_vs_trapped": 0.49511015787148005
+  },
+  {
+   "j": 1,
+   "ell": 28.0,
+   "log_rho": -27.725887222397812,
+   "floor_at_1": 0.27411277760218766,
+   "lam_cert_vs_trapped": 0.9902306592325791
+  },
+  {
+   "j": 2,
+   "ell": 14.0,
+   "log_rho": -27.725887222397812,
+   "floor_at_1": -13.725887222397812,
+   "lam_cert_vs_trapped": null
+  },
+  {
+   "j": 3,
+   "ell": 7.0,
+   "log_rho": -27.725887222397812,
+   "floor_at_1": -20.725887222397812,
+   "lam_cert_vs_trapped": null
+  }
+ ],
+ "quadrature": {
+  "mixing_TI_at_1": 28.242869145714288,
+  "mixing_TI_err_at_1": -0.031243631916083814,
+  "trapped_TI_quadrature_at_1": 0.000577100966350402,
+  "trapped_limit_exact_at_1": 0.0005770764032013709,
+  "trapped_quadrature_err_at_1": 2.4563149031149416e-08,
+  "twophase_exact_means_at_1": 28.24783958777043,
+  "twophase_quadrature_err_at_1": -0.026273189859942647,
+  "twophase_quadrature_max_abs_err": 0.026273189859942647
+ },
+ "expected_fp_ti_by_budget": [
+  {
+   "logT": 12,
+   "proposals_per_run": 167936,
+   "P_in_C_at_end": 0.0015534603333434876,
+   "P_ever_entered_C": 0.003796289236984496,
+   "expected_Lambda_hat_at_1": 0.016264848018873894
+  },
+  {
+   "logT": 14,
+   "proposals_per_run": 671744,
+   "P_in_C_at_end": 0.006185868546724901,
+   "P_ever_entered_C": 0.015101486923763119,
+   "expected_Lambda_hat_at_1": 0.06292640854107992
+  },
+  {
+   "logT": 16,
+   "proposals_per_run": 2686976,
+   "P_in_C_at_end": 0.024441191001037824,
+   "P_ever_entered_C": 0.05905380909021285,
+   "expected_Lambda_hat_at_1": 0.2461630086706385
+  },
+  {
+   "logT": 18,
+   "proposals_per_run": 10747904,
+   "P_in_C_at_end": 0.0938680441502998,
+   "P_ever_entered_C": 0.21610478150541002,
+   "expected_Lambda_hat_at_1": 0.9500934254164326
+  },
+  {
+   "logT": 20,
+   "proposals_per_run": 42991616,
+   "P_in_C_at_end": 0.3243844251173519,
+   "P_ever_entered_C": 0.622400923928609,
+   "expected_Lambda_hat_at_1": 3.4592435431002135
+  }
+ ],
+ "expected_twophase": {
+  "E_FD_at_1": 0.0005770912338436215,
+  "E_FC_at_1": 28.24783958780546,
+  "FD_exact_at_1": 0.0005770666706941263,
+  "FC_exact_at_1": 28.274112777629846,
+  "FC_quadrature_only_at_1": 28.24783958776989,
+  "FD_quadrature_only_at_1": 0.0005770912338431575,
+  "finite_run_bias_FC_at_1": 3.5569769352150615e-11,
+  "finite_run_bias_FD_at_1": 4.640385298237959e-16,
+  "plug_in_Lambda_of_expected_F_at_1": 28.247839587806
+ }
+}
+{
+ "Lambda_exact_at_1": 28.27411277763037,
+ "floor_at_1": 28.274112777602188,
+ "trapped_limit_at_1": 0.0005770764032013709,
+ "fp_at_1": [
+  0.0005754852483532871,
+  0.0005546672560655633,
+  0.0006312515919195977,
+  0.0005912715901405811,
+  0.0005928177414860899
+ ],
+ "fp_certified_at_1": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "fp_first_certified_lam": [
+  0.5220062499999999,
+  0.5220062499999999,
+  0.5220062499999999,
+  0.5220062499999999,
+  0.5220062499999999
+ ],
+ "fp_max_frac_in_C": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "fp_sampling_err_at_1": [
+  -0.2455875234222852,
+  -0.24560834141457294,
+  -0.2455317570787189,
+  -0.24557173708049793,
+  -0.24557019092915242
+ ],
+ "twophase_at_1": [
+  28.299701397327155,
+  28.12202475473451,
+  28.17244171465203,
+  28.217949893994746,
+  28.277439359569144
+ ],
+ "twophase_err_at_1": [
+  0.02558861969678361,
+  -0.15208802289586032,
+  -0.10167106297834039,
+  -0.056162883635625604,
+  0.0033265819387722217
+ ],
+ "twophase_max_abs_err": [
+  0.02558861969678361,
+  0.15208802504843177,
+  0.10167106610812837,
+  0.05616288760619881,
+  0.0033265819387722217
+ ],
+ "twophase_se_FC_at_1": [
+  0.08121774317232514,
+  0.0910096680328876,
+  0.08984329391518282,
+  0.08226774091943898,
+  0.09069994816554951
+ ],
+ "twophase_lam_c_hat": [
+  0.49465322726324246,
+  0.49782601007270527,
+  0.49692572450043654,
+  0.4961129871179623,
+  0.4950506470628174
+ ],
+ "twophase_edge_at_lam_c": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "split_rhat_k_at_1": 0.9998494485529311,
+ "per_chain_cert_log10_U": [
+  -12.184289242106518,
+  -12.184289242106518,
+  -12.184289242106518,
+  -12.089287324190181,
+  -12.089287324190181
+ ],
+ "greedy_ell_evaluations": [
+  80,
+  80,
+  80,
+  80,
+  80
+ ],
+ "proposals_per_fp_run": 2686976,
+ "proposals_per_twophase_run": 5373952,
+ "simulation_seconds": 1.196777105331421
+}
+{
+ "unrestricted": {
+  "lam": 0.2,
+  "T": 1048576,
+  "TV_k": 0.001601042718882831,
+  "mean_ell": 0.0005651324013768999,
+  "se": 1.486469577901582e-05,
+  "exact_mean_ell": 0.0005718856402014607
+ },
+ "restricted_C": {
+  "lam": 0.5,
+  "T": 1048576,
+  "TV_k": 2.9954967956652326e-05,
+  "mean_ell": 55.99822998046875,
+  "se": 0.0013069911468051231,
+  "exact_mean_ell": 55.999032795263496
+ },
+ "transition_matrix_detailed_balance_max_err": 5.342948306008566e-16
+}
+{
+ "brute_d": 24,
+ "brute_k0": 21,
+ "brute_a": 56.0,
+ "brute_lams": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "brute_max_abs_diff": 1.7763568394002505e-15,
+ "brute_level_counts_equal_binomial": true,
+ "note": "configuration-level enumeration of all 2^brute_d states of the same model family; the d=40 example uses the identical lumped code path",
+ "seconds": 3.4809648990631104
+}
+expected FP-TI at 1: 0.2461630086706385 P(in C at end): 0.024441191001037824

@@ -1,0 +1,6 @@
+seed,fp_Lambda_hat_1,fp_certified_1,fp_first_certified_grid_lam,fp_max_frac_in_C,twophase_Lambda_hat_1,twophase_err_1,twophase_se_FC_1,twophase_lam_c_hat,edge_occupancy_at_grid_lam_near_lam_c,per_chain_cert_log10_U,greedy_ell_evaluations,type
+0,0.000575485,True,0.522006,0.0,28.2997,+0.0256,0.0812,0.4947,0.0,-12.18,80,MEASURED (simulation)
+1,0.000554667,True,0.522006,0.0,28.122,-0.1521,0.0910,0.4978,0.0,-12.18,80,MEASURED (simulation)
+2,0.000631252,True,0.522006,0.0,28.1724,-0.1017,0.0898,0.4969,0.0,-12.18,80,MEASURED (simulation)
+3,0.000591272,True,0.522006,0.0,28.2179,-0.0562,0.0823,0.4961,0.0,-12.09,80,MEASURED (simulation)
+4,0.000592818,True,0.522006,0.0,28.2774,+0.0033,0.0907,0.4951,0.0,-12.09,80,MEASURED (simulation)

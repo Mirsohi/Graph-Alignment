@@ -1,0 +1,106 @@
+{
+ "vs_strong_by_candidate": {
+  "greedy": [
+   0,
+   24
+  ],
+  "lasso_backward": [
+   17,
+   24
+  ],
+  "backward_full": [
+   22,
+   23
+  ],
+  "best_visited": [
+   9,
+   24
+  ],
+  "selected (best log posterior)": [
+   23,
+   24
+  ]
+ },
+ "vs_selected_not_certified": [
+  {
+   "instance": "decoy20_s3",
+   "margin": -0.734238622464261,
+   "fp_true_error": -0.6416612403480144
+  },
+  {
+   "instance": "exact20_weak",
+   "margin": -0.20955611503844107,
+   "fp_true_error": 0.0019348771148386401
+  },
+  {
+   "instance": "exact20_weak_s1",
+   "margin": -0.12917802010223267,
+   "fp_true_error": 0.007210503894556464
+  },
+  {
+   "instance": "exact20_weak_s2",
+   "margin": -0.1290206573744912,
+   "fp_true_error": -0.007537070190416717
+  }
+ ],
+ "protein_pairs_by_witness": {
+  "cached graph-only witness": [
+   12,
+   16,
+   22
+  ],
+  "cached witness + 1 random transpositions": [
+   10,
+   11,
+   22
+  ],
+  "cached witness + 2 random transpositions": [
+   4,
+   6,
+   22
+  ],
+  "cached witness + 5 random transpositions": [
+   0,
+   0,
+   22
+  ],
+  "cached witness + 10 random transpositions": [
+   0,
+   0,
+   22
+  ],
+  "cached witness + 20 random transpositions": [
+   0,
+   0,
+   22
+  ],
+  "known alignment pi_true (evaluation only)": [
+   12,
+   16,
+   22
+  ]
+ },
+ "protein_runs_own_best_state": {
+  "certified_runs_at_3": 28,
+  "runs": 44,
+  "runs_where_own_best_equals_S_w": 43,
+  "median_beta_first_visit_best": 2.01,
+  "runs_nucleated_before_first_visit_best": 42,
+  "runs_with_nucleation": 44,
+  "certified_runs_cached": 28,
+  "own_best_so_far_first_cert_later_or_never": 26,
+  "median_first_cert_beta_cached": 1.68,
+  "median_first_cert_beta_own": 1.78
+ },
+ "protein_pairs_S_true_equals_S_w": 21,
+ "protein_min_seed_margin_nats": {
+  "median": 5.12224067383454,
+  "min": -24.182439654907512,
+  "max": 91.50371078799344
+ },
+ "protein_score_drop_one_transposition": {
+  "median": 10.5,
+  "min": 4,
+  "max": 20
+ }
+}
