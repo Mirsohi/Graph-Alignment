@@ -1,0 +1,235 @@
+{
+ "silent_graph": {
+  "all_cells": {
+   "cells": 64,
+   "starts_disagree_by_more_than_0_2": 56,
+   "starts_disagree_by_more_than_0_5": 53,
+   "both_groups_pass_rhat_1_01_when_disagree_0_5": 30,
+   "err_equal_weight_pool_median": 0.4927158929524501,
+   "err_equal_weight_pool_max": 0.9999999984419015,
+   "err_random_group_median": 0.9521191570398495,
+   "err_witness_group_median": 0.014323976085517054,
+   "err_witness_group_max": 0.9999999984419015,
+   "err_twophase_median": 3.3507160000417005e-05,
+   "err_twophase_max": 0.9999999984419015
+  },
+  "witness_success_cells": {
+   "cells": 56,
+   "starts_disagree_by_more_than_0_2": 56,
+   "starts_disagree_by_more_than_0_5": 53,
+   "both_groups_pass_rhat_1_01_when_disagree_0_5": 30,
+   "err_equal_weight_pool_median": 0.48896219537757796,
+   "err_equal_weight_pool_max": 0.4999999997210002,
+   "err_random_group_median": 0.9136642206187278,
+   "err_witness_group_median": 0.010316483202609639,
+   "err_witness_group_max": 0.9999999106847454,
+   "err_twophase_median": 2.682462312861545e-05,
+   "err_twophase_max": 0.03517999147356521
+  },
+  "by_offset": {
+   "-0.1": {
+    "cells": 14,
+    "starts_disagree_by_more_than_0_2": 14,
+    "starts_disagree_by_more_than_0_5": 12,
+    "both_groups_pass_rhat_1_01_when_disagree_0_5": 2,
+    "err_equal_weight_pool_median": 0.4278679157271909,
+    "err_equal_weight_pool_max": 0.49999991068474536,
+    "err_random_group_median": 0.00013282655542592084,
+    "err_witness_group_median": 0.8567009235396909,
+    "err_witness_group_max": 0.9999999106847454,
+    "err_twophase_median": 2.262974233736305e-05,
+    "err_twophase_max": 0.00024648969302357247
+   },
+   "0.03": {
+    "cells": 14,
+    "starts_disagree_by_more_than_0_2": 14,
+    "starts_disagree_by_more_than_0_5": 14,
+    "both_groups_pass_rhat_1_01_when_disagree_0_5": 8,
+    "err_equal_weight_pool_median": 0.4020303184026782,
+    "err_equal_weight_pool_max": 0.48950179471197386,
+    "err_random_group_median": 0.9019082480901782,
+    "err_witness_group_median": 0.09597280430420402,
+    "err_witness_group_max": 0.3350914417975267,
+    "err_twophase_median": 0.005442818339096378,
+    "err_twophase_max": 0.03517999147356521
+   },
+   "0.08": {
+    "cells": 14,
+    "starts_disagree_by_more_than_0_2": 14,
+    "starts_disagree_by_more_than_0_5": 14,
+    "both_groups_pass_rhat_1_01_when_disagree_0_5": 10,
+    "err_equal_weight_pool_median": 0.4981478211050017,
+    "err_equal_weight_pool_max": 0.49999470052704575,
+    "err_random_group_median": 0.9981478211050017,
+    "err_witness_group_median": 0.001178000931173151,
+    "err_witness_group_max": 0.010134761117193136,
+    "err_twophase_median": 7.359844236370927e-05,
+    "err_twophase_max": 0.0004886593094575176
+   },
+   "0.15": {
+    "cells": 14,
+    "starts_disagree_by_more_than_0_2": 14,
+    "starts_disagree_by_more_than_0_5": 13,
+    "both_groups_pass_rhat_1_01_when_disagree_0_5": 10,
+    "err_equal_weight_pool_median": 0.4998019475677531,
+    "err_equal_weight_pool_max": 0.4999999997210002,
+    "err_random_group_median": 0.9996188420990031,
+    "err_witness_group_median": 3.1368967062794795e-06,
+    "err_witness_group_max": 0.00013596162965578973,
+    "err_twophase_median": 2.8147370462194843e-07,
+    "err_twophase_max": 1.9797164151236224e-05
+   }
+  },
+  "note": "occupancy = fraction of a chain's draws in C; group occupancy = mean over its 4 chains; w_ref = window-profile reference weight of C; equal-weight pool = mean of the two groups"
+ },
+ "protein_v1chains": {
+  "pair_beta_cells": 110,
+  "starts_disagree_by_more_than_0_5": 45,
+  "both_groups_pass_rhat_1_01_when_disagree": 1,
+  "table": {
+   "random_1.25": {
+    "chains": 88,
+    "in_D": 88,
+    "crude": 0,
+    "tilted": 0,
+    "tv_eval": 32,
+    "tv_ge_05": 0,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 0
+   },
+   "witness_1.25": {
+    "chains": 88,
+    "in_D": 88,
+    "crude": 0,
+    "tilted": 0,
+    "tv_eval": 32,
+    "tv_ge_05": 0,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 0
+   },
+   "random_1.5": {
+    "chains": 88,
+    "in_D": 83,
+    "crude": 0,
+    "tilted": 2,
+    "tv_eval": 32,
+    "tv_ge_05": 10,
+    "rhat_pass_in_wrong": 8,
+    "wrong_eval": 10
+   },
+   "witness_1.5": {
+    "chains": 88,
+    "in_D": 53,
+    "crude": 0,
+    "tilted": 0,
+    "tv_eval": 32,
+    "tv_ge_05": 4,
+    "rhat_pass_in_wrong": 4,
+    "wrong_eval": 4
+   },
+   "random_1.75": {
+    "chains": 88,
+    "in_D": 58,
+    "crude": 0,
+    "tilted": 20,
+    "tv_eval": 32,
+    "tv_ge_05": 8,
+    "rhat_pass_in_wrong": 4,
+    "wrong_eval": 8
+   },
+   "witness_1.75": {
+    "chains": 88,
+    "in_D": 5,
+    "crude": 0,
+    "tilted": 0,
+    "tv_eval": 32,
+    "tv_ge_05": 0,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 0
+   },
+   "random_2.0": {
+    "chains": 88,
+    "in_D": 42,
+    "crude": 0,
+    "tilted": 21,
+    "tv_eval": 32,
+    "tv_ge_05": 11,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 11
+   },
+   "witness_2.0": {
+    "chains": 88,
+    "in_D": 0,
+    "crude": 0,
+    "tilted": 0,
+    "tv_eval": 32,
+    "tv_ge_05": 0,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 0
+   },
+   "random_2.5": {
+    "chains": 88,
+    "in_D": 44,
+    "crude": 0,
+    "tilted": 35,
+    "tv_eval": 32,
+    "tv_ge_05": 13,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 13
+   },
+   "witness_2.5": {
+    "chains": 88,
+    "in_D": 0,
+    "crude": 0,
+    "tilted": 0,
+    "tv_eval": 32,
+    "tv_ge_05": 0,
+    "rhat_pass_in_wrong": 0,
+    "wrong_eval": 0
+   }
+  },
+  "note": "nuD = fraction of a chain's draws in D; rhat_pass = group split-R-hat < 1.01 (analyze_v1chains.py); 4 chains of 2^21 per start type"
+ },
+ "reference_instances_max_phase_weight_error": {
+  "pscdb_N_74": {
+   "n": 50,
+   "twophase": 0.035615346725553415,
+   "mh_random": 0.041900634765625,
+   "mh_witness": 0.04534912109375,
+   "annealed": 0.024993896484375,
+   "pt_table_row": 0.032032012939453125
+  },
+  "pscdb_CL_64": {
+   "n": 71,
+   "twophase": 0.043481545930097315,
+   "mh_random": 0.13549728505838143,
+   "mh_witness": 0.14188120469546228,
+   "annealed": 0.25805914094863536,
+   "pt_table_row": 0.14491770371889978
+  },
+  "pscdb_O_19": {
+   "n": 103,
+   "twophase": 0.03912093600070374,
+   "mh_random": 0.9999866111027155,
+   "mh_witness": 0.9315616799164561,
+   "annealed": 0.9999866111027155,
+   "pt_table_row": 0.9999599082218561
+  },
+  "syn_n40_d6_q0.1_s1": {
+   "n": 40,
+   "twophase": 0.015211005640668893,
+   "mh_random": 0.37735699336502515,
+   "mh_witness": 0.17922951962825118,
+   "annealed": 0.5652232043025252,
+   "pt_table_row": 0.2675455560832619
+  },
+  "pscdb_N_141": {
+   "n": 142,
+   "twophase": 0.07623389006101994,
+   "mh_random": 0.9995104323769057,
+   "mh_witness": 0.996783417457585,
+   "annealed": 0.8788710217838073,
+   "pt_table_row": 0.9995104323769057
+  }
+ }
+}

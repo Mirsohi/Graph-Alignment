@@ -1,11 +1,11 @@
 # Graph-Alignment
 
-This repository holds code and data for two papers by Melika Gorgi and Kourosh Mirsohi.
+This repository holds code and data for two papers.
 
 | Paper | Where |
 |---|---|
-| Certifying and Correcting Silent MCMC Failures: From Variable Selection to Protein Alignment (2026) | [`certify-silent-mcmc/`](certify-silent-mcmc/), with its own README |
-| Auditing Bayesian Graph Alignment: Diagnostic Comparisons and Reference Failure ([arXiv:2609.23232](https://arxiv.org/abs/2609.23232)) | the repository root, described below |
+| Certifying and Correcting Silent MCMC Failures: From Variable Selection to Protein Alignment, Kourosh Mirsohi, Melika Gorgi and Ali Zakeri (2026) | [`certify-silent-mcmc/`](certify-silent-mcmc/), with its own README |
+| Auditing Bayesian Graph Alignment: Diagnostic Comparisons and Reference Failure, Melika Gorgi and Kourosh Mirsohi ([arXiv:2609.23232](https://arxiv.org/abs/2609.23232)) | the repository root, described below |
 
 ## Auditing Bayesian Graph Alignment
 
