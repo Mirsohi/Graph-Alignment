@@ -1,0 +1,55 @@
+adk_crystal_control 214 Sw 563 Sreq [534.5, 548.4] S_TI [563, 563] deg [555, 554, 512, 450, 395] S_true 563
+adk_open_closed 214 Sw 505 Sreq [503.8, 497.8] S_TI [505, 505] deg [497, 495, 456, 401, 366] S_true 505
+pscdb_B_38 210 Sw 597 Sreq [570.5, 578.3] S_TI [597, 597] deg [586, 573, 538, 502, 416] S_true 597
+pscdb_B_44 185 Sw 553 Sreq [553.4, 548.1] S_TI [553, 553] deg [543, 524, 494, 466, 366] S_true 553
+pscdb_CD_21 233 Sw 600 Sreq [591.2, 603.4] S_TI [600, 600] deg [596, 581, 543, 499, 422] S_true 600
+pscdb_CL_64 71 Sw 171 Sreq [172.9, 172.5] S_TI [171, 171] deg [163, 155, 135, 96, 49] S_true 171
+pscdb_ID_55 183 Sw 500 Sreq [484.0, 485.0] S_TI [500, 500] deg [488, 466, 443, 388, 319] S_true 500
+pscdb_IL_55 238 Sw 632 Sreq [632.4, 636.1] S_TI [632, 631] deg [612, 610, 574, 520, 451] S_true 632
+pscdb_IL_74 213 Sw 523 Sreq [528.3, 529.9] S_TI [523, 523] deg [513, 506, 483, 419, 344] S_true 523
+pscdb_N_139 224 Sw 635 Sreq [601.8, 610.7] S_TI [635, 635] deg [619, 601, 592, 557, 413] S_true 635
+pscdb_N_141 142 Sw 394 Sreq [394.8, 388.3] S_TI [394, 394] deg [383, 370, 343, 295, 235] S_true 394
+pscdb_N_185 160 Sw 486 Sreq [487.5, 481.8] S_TI [486, 486] deg [466, 463, 418, 373, 299] S_true 486
+pscdb_N_217 202 Sw 569 Sreq [551.5, 549.8] S_TI [569, 569] deg [560, 546, 520, 480, 375] S_true 569
+pscdb_N_261 181 Sw 523 Sreq [496.4, 499.2] S_TI [523, 523] deg [510, 500, 466, 411, 336] S_true 523
+pscdb_N_271 235 Sw 681 Sreq [660.7, 666.7] S_TI [681, 681] deg [669, 662, 624, 580, 461] S_true 681
+pscdb_N_288 239 Sw 671 Sreq [648.7, 644.3] S_TI [671, 671] deg [664, 653, 629, 550, 451] S_true 671
+pscdb_N_74 50 Sw 115 Sreq [115.1, 115.2] S_TI [115, 115] deg [110, 102, 77, 61, 35] S_true 115
+pscdb_N_75 207 Sw 660 Sreq [621.5, 629.5] S_TI [660, 660] deg [642, 636, 603, 535, 434] S_true 659
+pscdb_N_82 185 Sw 461 Sreq [442.1, 447.7] S_TI [461, 461] deg [448, 433, 420, 367, 301] S_true 461
+pscdb_O_16 154 Sw 450 Sreq [457.0, 458.1] S_TI [450, 450] deg [443, 439, 406, 368, 275] S_true 450
+pscdb_O_17 124 Sw 302 Sreq [303.7, 304.0] S_TI [302, 302] deg [296, 289, 265, 229, 153] S_true 302
+pscdb_O_19 103 Sw 282 Sreq [279.8, 277.9] S_TI [282, 282] deg [271, 261, 239, 191, 118] S_true 282
+search pscdb_N_74 15 1 115 1.9s
+search pscdb_N_74 15 2 80 0.0s
+search pscdb_N_74 17 1 83 0.0s
+search pscdb_N_74 17 2 85 0.0s
+search pscdb_N_74 19 1 115 0.0s
+search pscdb_N_74 19 2 115 0.0s
+search pscdb_N_74 None 1 115 0.2s
+search pscdb_N_74 None 2 115 0.2s
+search pscdb_CL_64 15 1 115 0.0s
+search pscdb_CL_64 15 2 112 0.0s
+search pscdb_CL_64 17 1 130 0.0s
+search pscdb_CL_64 17 2 128 0.0s
+search pscdb_CL_64 19 1 130 0.1s
+search pscdb_CL_64 19 2 125 0.1s
+search pscdb_CL_64 None 1 171 0.3s
+search pscdb_CL_64 None 2 171 0.2s
+search pscdb_O_19 15 1 168 0.0s
+search pscdb_O_19 15 2 161 0.0s
+search pscdb_O_19 17 1 177 0.0s
+search pscdb_O_19 17 2 171 0.0s
+search pscdb_O_19 19 1 185 0.1s
+search pscdb_O_19 19 2 236 0.1s
+search pscdb_O_19 None 1 204 0.3s
+search pscdb_O_19 None 2 282 0.3s
+search pscdb_N_141 15 1 200 0.0s
+search pscdb_N_141 15 2 220 0.0s
+search pscdb_N_141 17 1 233 0.0s
+search pscdb_N_141 17 2 256 0.0s
+search pscdb_N_141 19 1 245 0.1s
+search pscdb_N_141 19 2 264 0.1s
+search pscdb_N_141 None 1 394 1.5s
+search pscdb_N_141 None 2 394 1.4s
+done {'wall_seconds': 7.069360256195068, 'python': '3.13.18', 'numpy': '2.4.4'}

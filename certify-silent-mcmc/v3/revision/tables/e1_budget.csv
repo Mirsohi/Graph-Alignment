@@ -1,0 +1,6 @@
+steps_per_point,proposals_per_run,P_ever_entered_C,P_in_C_at_end,E_Lambda_hat_FP_at_1,Lambda_exact_at_1,type
+2^12,167936,0.0038,0.0016,0.0163,28.2741,ANALYTICAL (exact law of the single-flip MH chain)
+2^14,671744,0.0151,0.0062,0.0629,28.2741,ANALYTICAL (exact law of the single-flip MH chain)
+2^16,2686976,0.0591,0.0244,0.2462,28.2741,ANALYTICAL (exact law of the single-flip MH chain)
+2^18,10747904,0.2161,0.0939,0.9501,28.2741,ANALYTICAL (exact law of the single-flip MH chain)
+2^20,42991616,0.6224,0.3244,3.4592,28.2741,ANALYTICAL (exact law of the single-flip MH chain)

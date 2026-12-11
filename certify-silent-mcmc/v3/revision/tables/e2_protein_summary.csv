@@ -1,0 +1,9 @@
+witness,pairs_certified_all_seeds,pairs_certified_any_seed,pairs
+cached graph-only witness,12,16,22
+cached witness + 1 random transpositions,10,11,22
+cached witness + 2 random transpositions,4,6,22
+cached witness + 5 random transpositions,0,0,22
+cached witness + 10 random transpositions,0,0,22
+cached witness + 20 random transpositions,0,0,22
+known alignment pi_true (evaluation only),12,16,22
+best state visited by the same standard-TI run (run level),28,,44 runs
